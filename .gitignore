@@ -1,0 +1,32 @@
+# 环境与缓存
+__pycache__/
+*.pyc
+.venv/
+
+# 密钥与配置
+.env
+mvp/publisher_sau.config.json
+
+# 登录态（换机需重新登录）
+third_party/social-auto-upload/cookies/
+third_party/social-auto-upload/conf.py
+third_party/social-auto-upload/verify_code.txt
+third_party/social-auto-upload/*.log
+third_party/social-auto-upload/qrcode.png
+
+# 素材库与生成产物（用户数据，不入库）
+mvp/materials.csv
+mvp/materials/
+mvp/output/
+
+# social-auto-upload 本地运行产物
+third_party/social-auto-upload/videos/
+third_party/social-auto-upload/media/
+third_party/social-auto-upload/logs/
+third_party/social-auto-upload/db/
+third_party/social-auto-upload/debug_*.png
+third_party/social-auto-upload/.pytest_cache/
+
+# IDE
+.idea/
+.vscode/

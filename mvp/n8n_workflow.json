@@ -1,0 +1,54 @@
+{
+  "name": "自动宣传视频 MVP：脚本生成",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "trigger-manual-001",
+      "name": "手动触发",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [-200, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/generate",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"topic\": \"食品包装袋生产线\",\n  \"product\": \"食品级包装袋\",\n  \"selling_points\": \"食品级原料、高速印刷、ISO认证\",\n  \"duration\": 30,\n  \"platforms\": [\"douyin\", \"bilibili\", \"wechat\"]\n}",
+        "options": {}
+      },
+      "id": "http-gen-001",
+      "name": "调用脚本生成服务",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/build",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ script: $json.script, topic: $json.script.title }) }}",
+        "options": {}
+      },
+      "id": "http-build-001",
+      "name": "构建待审包",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [200, 0]
+    }
+  ],
+  "connections": {
+    "手动触发": {
+      "main": [[{ "node": "调用脚本生成服务", "type": "main", "index": 0 }]]
+    },
+    "调用脚本生成服务": {
+      "main": [[{ "node": "构建待审包", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

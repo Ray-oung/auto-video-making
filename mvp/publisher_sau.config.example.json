@@ -1,0 +1,14 @@
+{
+  "_说明": "复制为 publisher_sau.config.json 后填写。sau_python 指向 social-auto-upload 虚拟环境里的 python.exe；accounts 的 key 是平台（douyin/bilibili/wechat/kuaishou/xiaohongshu/youtube），value 是登录时使用的账号名",
+  "sau_python": "D:/autovideomaking/third_party/social-auto-upload/.venv/Scripts/python.exe",
+  "accounts": {
+    "douyin": "my_factory_douyin",
+    "bilibili": "my_factory_bilibili",
+    "wechat": "my_factory_wechat"
+  },
+  "schedule": "",
+  "bilibili_tid": 249,
+  "youtube_visibility": "public",
+  "tencent_draft": false,
+  "extra_args": {}
+}

@@ -1,0 +1,9 @@
+id,path,type,product_line,scene,language,tags,description,updated_at
+m0001,materials/videos/production_line_1.mp4,video,包装袋,车间,zh,"车间,产线,吹膜,印刷,高速,实拍",高速吹膜印刷生产线实拍,2026-08-13 10:00
+m0002,materials/videos/quality_check.mp4,video,包装袋,质检,zh,"质检,检测,仪器,密封,实拍",质检员密封检测仪器检查,2026-08-13 10:01
+m0003,materials/videos/export_shipping.mp4,video,包装袋,出货,en,"出货,物流,集装箱,外贸,实拍",外贸订单装箱出货,2026-08-13 10:02
+m0004,materials/images/product_family.jpg,image,包装袋,产品,zh,"产品图,系列,多规格,白底",产品家族白底图,2026-08-13 10:03
+m0005,materials/images/factory_exterior.jpg,image,包装袋,厂房,zh,"厂房,外观,大门,实景",工厂外景实拍,2026-08-13 10:04
+m0006,materials/docs/wechat_article_2025.md,doc,包装袋,内容,zh,"公众号,文章,卖点,原料",公众号文章产品卖点与原料,2026-08-13 10:05
+m0007,materials/docs/press_release_q2.md,doc,包装袋,内容,zh,"新闻稿,认证,ISO,出口",新闻稿认证与出口业绩,2026-08-13 10:06
+m0008,materials/audio/bgm_corporate.mp3,audio,通用,配乐,zh,"背景音乐,轻快,商用",轻快商用背景音乐,2026-08-13 10:07
